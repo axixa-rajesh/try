@@ -1,0 +1,2 @@
+This is the one file created
+write -> add -> commit(git)     ---->   push (github)
